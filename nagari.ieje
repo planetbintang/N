@@ -1,8 +1,1 @@
-{
-  "format": "planetbintang-kata-ieje/1",
-  "kata": "nagari",
-  "huruf_pertama": "n",
-  "huruf_kedua": "a",
-  "bahasa": "Indonesia",
-  "status_definisi": "menunggu-verifikasi-kamus"
-}
+{"kata":"nagari","bahasa":"id","sumber":"KBBI v6.1.0 wordlist"}
